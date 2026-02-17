@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariela & Luis | Nuestra Boda</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Botón de música -->
+    <button class="music-toggle" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <!-- Hero Section (sin cuadro en la fecha) -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Mariela & Luis</h1>
+            <div class="divider"></div>
+            <div class="names">Nos Casamos</div>
+            <p class="date">04 de Abril, 2026</p>
+        </div>
+        <div class="scroll-down" id="scrollDown">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown" id="countdown">
+        <div class="container">
+            <div class="section-title">
+                <h2>Cuenta Regresiva</h2>
+                <div class="section-subtitle">Hasta Nuestro Gran Día</div>
+            </div>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalles -->
+    <section class="details" id="details">
+        <div class="container">
+            <div class="section-title">
+                <h2>Detalles del Evento</h2>
+                <div class="section-subtitle">Todo Lo Que Necesitas Saber</div>
+            </div>
+            <div class="details-container">
+                <div class="detail-card">
+                    <div class="detail-icon"><i class="far fa-calendar-alt"></i></div>
+                    <h3>Fecha</h3>
+                    <p>04 de Abril, 2026</p>
+                    <p>Un sábado de Primavera</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon"><i class="far fa-clock"></i></div>
+                    <h3>Horario</h3>
+                    <p>Llegada de invitados: 5:30 hrs</p>
+                    <p>Ceremonia de Civil: 6:00 hrs</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Ubicación</h3>
+                    <p>Vitrales Salon & Jardin de Eventos</p>
+                    <p>Costa de oro #50 Colonia Valle dorado</p>
+                    <p>Matamoros, Tamaulipas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Itinerario -->
+    <section class="itinerario" id="itinerario">
+        <div class="container">
+            <div class="section-title">
+                <h2>Itinerario del Día</h2>
+                <div class="section-subtitle">Nuestra Agenda Especial</div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">5:30 p.m</div>
+                        <h3 class="timeline-title">Llegada de Invitados</h3>
+                        <p>Bienvenida en el Salón</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">6:00 p.m</div>
+                        <h3 class="timeline-title">Ceremonia Civil</h3>
+                        <p>Celebración de la unión matrimonial</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">8:00 p.m</div>
+                        <h3 class="timeline-title">Banquete</h3>
+                        <p>Un delicioso platillo para degustar</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">9:00 p.m</div>
+                        <h3 class="timeline-title">Baile</h3>
+                        <p>Música y Baile para celebrar</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">1:00 a.m</div>
+                        <h3 class="timeline-title">Finalización</h3>
+                        <p>Termina el evento</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regalos -->
+    <section class="regalos" id="regalos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lista de Regalos</h2>
+                <div class="section-subtitle">Su Presencia Es Nuestro Mejor Regalo</div>
+            </div>
+            <div class="regalos-container">
+                <div class="regalo-card-single">
+                    <div class="regalo-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Obsequio en efectivo</h3>
+                    <p>Tu contribución nos ayudará a comenzar nuestra vida juntos</p>
+                    <p class="regalo-desc">(Opcional)</p>
+                </div>  
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería con tus imágenes -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Sesión Especial</h2>
+                <div class="section-subtitle">Fotografías que capturan la esencia de este momento único en nuestras vidas.</div>
+            </div>
+            <div class="gallery-container">
+                <div class="gallery-item" data-src="fotos/6.jpg">
+                    <img src="fotos/6.jpg" alt="Juntos comienza nuestro para siempre.">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-src="fotos/12.jpg">
+                    <img src="fotos/12.jpg" alt="Reserva la Fecha!">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-src="fotos/14.jpg">
+                    <img src="fotos/14.jpg" alt="Tú y yo, para siempre.">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-src="fotos/3.jpg">
+                    <img src="fotos/3.jpg" alt="Nuestros Anillos.">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-src="fotos/10.jpg">
+                    <img src="fotos/10.jpg" alt="04-04-2026">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-src="fotos/16.jpg">
+                    <img src="fotos/16.jpg" alt="La aventura comienza juntos.">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparte tus fotos (Drive) - SIN MODIFICAR -->
+    <section class="comparte-fotos" id="comparte-fotos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comparte Tus Fotos</h2>
+                <div class="section-subtitle">Guarda Tus Recuerdos con Nosotros</div>
+            </div>
+            <div class="drive-container">
+                <div class="drive-icon"><i class="fab fa-google-drive"></i></div>
+                <h3 class="drive-title">Sube Tus Fotos a Nuestra Carpeta</h3>
+                <p class="drive-description">Queremos crear un álbum colectivo con todos los momentos especiales de nuestro día. Por favor, sube tus fotos y videos a nuestra carpeta de Google Drive.</p>
+                <div class="drive-instructions">
+                    <h4>Instrucciones:</h4>
+                    <ol>
+                        <li>Haz clic en el botón "Subir Fotos a Drive"</li>
+                        <li>Inicia sesión con tu cuenta de Google</li>
+                        <li>Arrastra y suelta tus fotos o haz clic para seleccionarlas</li>
+                        <li>Por favor, sube solo fotos del evento de la boda</li>
+                    </ol>
+                </div>
+                <!-- RECUERDA REEMPLAZAR CON TU ENLACE DE DRIVE -->
+                <a href="https://drive.google.com/drive/folders/TU-CARPETA-AQUI" target="_blank" class="drive-btn"><i class="fas fa-cloud-upload-alt"></i> Subir Fotos a Drive</a>
+                <div class="cloud-icons">
+                    <i class="fas fa-camera cloud-icon"></i>
+                    <i class="fas fa-images cloud-icon"></i>
+                    <i class="fas fa-photo-video cloud-icon"></i>
+                    <i class="fas fa-share-alt cloud-icon"></i>
+                    <i class="fas fa-heart cloud-icon"></i>
+                </div>
+                <p class="drive-note">* El enlace estará disponible hasta el 7 de Abril de 2026.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ubicación</h2>
+                <div class="section-subtitle">Donde Celebraremos</div>
+            </div>
+            <div class="location-header">
+                <h3><i class="fas fa-map-marker-alt"></i> Vitrales Salon & Jardin de Eventos</h3>
+                <p>Costa de Oro #50, Col. Valle Dorado, Matamoros, Tamaulipas</p>
+            </div>
+            <div class="location-container">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3590.7985931588164!2d-97.517867!3d25.8431812!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x866feb539821caff%3A0x7f867e0e819bd05b!2sCosta%20de%20Oro%2050%2C%20Valle%20Dorado%2C%2087382%20Heroica%20Matamoros%2C%20Tamps.!5e0!3m2!1ses-419!2smx!4v1768196448925!5m2!1ses-419!2smx" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="location-button-container">
+                <a href="https://maps.app.goo.gl/Dd4WkPjLDkTXoMci8" target="_blank" class="directions-btn"><i class="fas fa-directions"></i> Cómo Llegar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp" id="rsvp">
+        <div class="container">
+            <div class="section-title">
+                <h2>Confirma Tu Asistencia</h2>
+                <div class="section-subtitle">Por Favor Confirma Antes del 20 de Marzo</div>
+                   <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">Al llenar este formulario, se abrirá automáticamente un mensaje de WhatsApp para confirmar tu asistencia a la boda de Mariela y Luis. Solo deberás enviarlo para que podamos registrar tu confirmación, recuerda confirmar tambien la asistencia de tus pases otorgados (personas). ¡Gracias por acompañarnos en este día tan especial!</p>
+            </div>
+            <div class="rsvp-form">
+                <form id="rsvpForm">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" class="form-control" placeholder="Ej. María García López" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Número de Asistentes *</label>
+                        <select id="guests" class="form-control" required>
+                            <option value="" disabled selected>Selecciona el número de personas</option>
+                            <option value="1">1 persona</option>
+                            <option value="2">2 personas</option>
+                            <option value="3">3 personas</option>
+                            <option value="4">4 personas</option>
+                            <option value="5">5 personas</option>
+                            <option value="6">6 personas</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>¿Asistirás a nuestra boda? *</label>
+                        <div class="attendance-options">
+                            <div class="attendance-option">
+                                <input type="radio" id="attendance-yes" name="attendance" value="Sí, con mucho gusto" required>
+                                <label for="attendance-yes">Sí, con mucho gusto</label>
+                            </div>
+                            <div class="attendance-option">
+                                <input type="radio" id="attendance-no" name="attendance" value="Lamentablemente no podré asistir" required>
+                                <label for="attendance-no">Lamentablemente no podré asistir</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje para los novios (opcional)</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Escribe un mensaje especial para Mariela y Luis..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Confirmar Asistencia</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensaje final -->
+    <section class="final-message">
+        <div class="container">
+            <h2>Gracias por compartir este día con nosotros</h2>
+            <p>Su presencia es el regalo más valioso que podemos recibir. Los esperamos con el corazón lleno de amor e ilusión para celebrar juntos el inicio de esta nueva etapa de nuestras vidas.</p>
+            <p>Que este día quede grabado en nuestra memoria como el inicio de un hermoso viaje que recorreremos juntos.</p>
+            <div class="signature">Mariela & Luis</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2024 Mariela & Luis - Nuestra Boda</p>
+            <p>Web Diseñada por <span class="heart">Juan Acevedo</p>
+            <p>Contacto: ig: juanjooacv</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
